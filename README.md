@@ -1,4 +1,4 @@
-# 🖥️ OKEY-AMY OS | Build 2026-12-16-LTS
+# 🖥️ OKEY-AMY OS | Build 2026-12-17-LTS
 
 <div align="center">
 
@@ -25,7 +25,7 @@ $ neofetch --source banner.txt
 okey@amy-os ~
 ──────────────
 OS:      OkeyAmy Linux x86_64
-Build:   2026-12-16-LTS
+Build:   2026-12-17-LTS
 Status:  active (running)
 Repos:   42
 Focus:   AI/ML · Building hard things · Explorer of many things
@@ -42,14 +42,14 @@ Contact: amaobiokeoma@gmail.com
 $ pacman -Qs | sort -k2 -rn
 # languages — calculated from repo counts
 
-[████████░░░░░░░░░░░░] typescript      38%
-[█████░░░░░░░░░░░░░░░] python          25%
+[████████░░░░░░░░░░░░] typescript      39%
+[█████░░░░░░░░░░░░░░░] python          24%
 [██░░░░░░░░░░░░░░░░░░] html            10%
 [██░░░░░░░░░░░░░░░░░░] javascript      10%
-[██░░░░░░░░░░░░░░░░░░] rust             8%
+[█░░░░░░░░░░░░░░░░░░░] rust             7%
 [█░░░░░░░░░░░░░░░░░░░] go               5%
-[█░░░░░░░░░░░░░░░░░░░] jupyter notebook   3%
-[█░░░░░░░░░░░░░░░░░░░] solidity         3%
+[░░░░░░░░░░░░░░░░░░░░] jupyter notebook   2%
+[░░░░░░░░░░░░░░░░░░░░] solidity         2%
 ```
 
 ---
