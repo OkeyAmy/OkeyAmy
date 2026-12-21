@@ -1,4 +1,4 @@
-# 🖥️ OKEY-AMY OS | Build 2026-12-20-LTS
+# 🖥️ OKEY-AMY OS | Build 2026-12-21-LTS
 
 <div align="center">
 
@@ -25,9 +25,9 @@ $ neofetch --source banner.txt
 okey@amy-os ~
 ──────────────
 OS:      OkeyAmy Linux x86_64
-Build:   2026-12-20-LTS
+Build:   2026-12-21-LTS
 Status:  active (running)
-Repos:   43
+Repos:   47
 Focus:   AI/ML · Building hard things · Explorer of many things
 GitHub:  github.com/OkeyAmy
 Contact: amaobiokeoma@gmail.com
@@ -42,12 +42,12 @@ Contact: amaobiokeoma@gmail.com
 $ pacman -Qs | sort -k2 -rn
 # languages — calculated from repo counts
 
-[████████░░░░░░░░░░░░] typescript      38%
-[█████░░░░░░░░░░░░░░░] python          26%
-[██░░░░░░░░░░░░░░░░░░] html            10%
-[██░░░░░░░░░░░░░░░░░░] javascript      10%
+[█████████░░░░░░░░░░░] typescript      43%
+[█████░░░░░░░░░░░░░░░] python          24%
+[██░░░░░░░░░░░░░░░░░░] html             9%
+[██░░░░░░░░░░░░░░░░░░] javascript       9%
 [█░░░░░░░░░░░░░░░░░░░] rust             7%
-[█░░░░░░░░░░░░░░░░░░░] go               5%
+[█░░░░░░░░░░░░░░░░░░░] go               4%
 [░░░░░░░░░░░░░░░░░░░░] jupyter notebook   2%
 [░░░░░░░░░░░░░░░░░░░░] solidity         2%
 ```
@@ -61,16 +61,16 @@ $ pacman -Qs | sort -k2 -rn
 
 <table>
   <tr>
-    <td><a href="https://github.com/OkeyAmy/redmi-pulse"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=redmi-pulse&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
-    <td><a href="https://github.com/OkeyAmy/Fiberwork"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=Fiberwork&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/lumenprompt"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=lumenprompt&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/tradewise"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=tradewise&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OkeyAmy/nairarail"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=nairarail&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
-    <td><a href="https://github.com/OkeyAmy/mw"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=mw&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/pollar"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=pollar&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/buy-me-tokens"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=buy-me-tokens&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/OkeyAmy/tab-pollar"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=tab-pollar&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
-    <td><a href="https://github.com/OkeyAmy/wallpaper"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=wallpaper&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/stellar402"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=stellar402&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
+    <td><a href="https://github.com/OkeyAmy/vault-pilot"><img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=OkeyAmy&repo=vault-pilot&theme=dark&hide_border=true&bg_color=000000&title_color=00ff00&text_color=c9d1d9&icon_color=00ff00" /></a></td>
   </tr>
 </table>
 
